@@ -1,0 +1,183 @@
+// Button Component Styles - Based on WinX Design
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-sm;
+  padding: $spacing-sm $spacing-md;
+  border: $border-width-medium solid transparent;
+  border-radius: $border-radius-sm;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  font-family: $font-family-primary;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all $transition-normal;
+  min-height: 44px; // Touch target
+  
+  @include focus-ring;
+  
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+  
+  // Primary button (black background)
+  &--primary {
+    background-color: $primary-black;
+    color: $primary-white;
+    border-color: $primary-black;
+    
+    &:hover:not(:disabled) {
+      background-color: lighten($primary-black, 10%);
+      border-color: lighten($primary-black, 10%);
+    }
+    
+    &:active {
+      background-color: lighten($primary-black, 5%);
+    }
+  }
+  
+  // Secondary button (outline style)
+  &--secondary {
+    background-color: transparent;
+    color: $primary-black;
+    border-color: $primary-black;
+    
+    &:hover:not(:disabled) {
+      background-color: $primary-black;
+      color: $primary-white;
+    }
+    
+    &:active {
+      background-color: lighten($primary-black, 5%);
+    }
+  }
+  
+  // Success button (green)
+  &--success {
+    background-color: $success-green;
+    color: $primary-white;
+    border-color: $success-green;
+    
+    &:hover:not(:disabled) {
+      background-color: darken($success-green, 10%);
+      border-color: darken($success-green, 10%);
+    }
+  }
+  
+  // Warning button (orange)
+  &--warning {
+    background-color: $warning-orange;
+    color: $primary-white;
+    border-color: $warning-orange;
+    
+    &:hover:not(:disabled) {
+      background-color: darken($warning-orange, 10%);
+      border-color: darken($warning-orange, 10%);
+    }
+  }
+  
+  // Error/Danger button (red)
+  &--danger {
+    background-color: $error-red;
+    color: $primary-white;
+    border-color: $error-red;
+    
+    &:hover:not(:disabled) {
+      background-color: darken($error-red, 10%);
+      border-color: darken($error-red, 10%);
+    }
+  }
+  
+  // Ghost button (no background)
+  &--ghost {
+    background-color: transparent;
+    color: $primary-black;
+    border-color: transparent;
+    
+    &:hover:not(:disabled) {
+      background-color: $gray-light;
+    }
+  }
+  
+  // Size variants
+  &--small {
+    padding: $spacing-xs $spacing-sm;
+    font-size: $font-size-sm;
+    min-height: 36px;
+  }
+  
+  &--large {
+    padding: $spacing-md $spacing-lg;
+    font-size: $font-size-lg;
+    min-height: 52px;
+  }
+  
+  // Full width
+  &--full-width {
+    width: 100%;
+  }
+  
+  // Icon buttons
+  &--icon-only {
+    padding: $spacing-sm;
+    min-width: 44px;
+    
+    &.btn--small {
+      padding: $spacing-xs;
+      min-width: 36px;
+    }
+    
+    &.btn--large {
+      padding: $spacing-md;
+      min-width: 52px;
+    }
+  }
+  
+  // Loading state
+  &--loading {
+    position: relative;
+    color: transparent;
+    
+    &::after {
+      @include center-absolute;
+      content: '';
+      width: 20px;
+      height: 20px;
+      border: 2px solid transparent;
+      border-top: 2px solid currentColor;
+      border-radius: $border-radius-round;
+      animation: spin 1s linear infinite;
+    }
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+// Floating Action Button
+.fab {
+  @extend .btn;
+  width: 56px;
+  height: 56px;
+  border-radius: $border-radius-round;
+  box-shadow: $shadow-medium;
+  position: fixed;
+  bottom: $spacing-xl;
+  right: $spacing-xl;
+  z-index: $z-index-popover;
+  
+  @include hover-lift;
+  
+  &--small {
+    width: 40px;
+    height: 40px;
+  }
+}

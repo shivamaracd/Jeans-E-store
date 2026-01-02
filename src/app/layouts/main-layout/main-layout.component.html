@@ -1,0 +1,176 @@
+<!-- Header
+<header class="main-header">
+  <div class="container">
+    <div class="header-content">
+      <button 
+        class="mobile-menu-btn"
+        (click)="toggleMobileMenu()"
+        [class.active]="isMobileMenuOpen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="logo">
+        <a routerLink="/">
+          <span class="logo-text">WinX</span>
+        </a>
+      </div>
+
+      <nav class="desktop-nav">
+        <ul class="nav-list">
+          <li *ngFor="let item of navigationItems" class="nav-item">
+            <a 
+              [routerLink]="item.link" 
+              class="nav-link"
+              [class.has-dropdown]="item.hasDropdown">
+              {{ item.label }}
+              <mat-icon *ngIf="item.hasDropdown" class="dropdown-icon">keyboard_arrow_down</mat-icon>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="search-container">
+        <mat-form-field appearance="outline" class="search-field">
+          <input 
+            matInput 
+            placeholder="Search..." 
+            [value]="searchQuery"
+            (input)="searchQuery = $any($event.target).value"
+            (keyup.enter)="onSearch()">
+          <mat-icon matSuffix (click)="onSearch()" class="search-icon">search</mat-icon>
+        </mat-form-field>
+      </div>
+
+      <div class="user-actions">
+        <a href="#" class="action-link">Blogs</a>
+        
+        <a href="#" class="action-link">FAQs</a>
+
+        <button 
+          mat-icon-button 
+          class="action-btn"
+          (click)="onProfileClick()">
+          <mat-icon>person</mat-icon>
+        </button>
+
+        <button 
+          mat-icon-button 
+          class="action-btn">
+          <mat-icon>favorite_border</mat-icon>
+        </button>
+
+        <button 
+          mat-icon-button 
+          class="action-btn cart-btn"
+          (click)="onCartClick()">
+          <mat-icon 
+            [matBadge]="cartItemCount$ | async" 
+            [matBadgeHidden]="(cartItemCount$ | async) === 0"
+            matBadgeColor="warn"
+            matBadgeSize="small">
+            shopping_cart
+          </mat-icon>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div 
+    class="mobile-menu-overlay" 
+    *ngIf="isMobileMenuOpen"
+    (click)="toggleMobileMenu()">
+  </div>
+
+  <nav class="mobile-menu" [class.open]="isMobileMenuOpen">
+    <div class="mobile-menu-header">
+      <span class="mobile-menu-title">Menu</span>
+      <button 
+        class="mobile-menu-close"
+        (click)="toggleMobileMenu()">
+        <mat-icon>close</mat-icon>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li *ngFor="let item of navigationItems" class="mobile-nav-item">
+        <a 
+          [routerLink]="item.link" 
+          class="mobile-nav-link"
+          (click)="toggleMobileMenu()">
+          {{ item.label }}
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header> -->
+
+<app-header></app-header>
+
+<!-- Main Content -->
+<main class="main-content">
+  <router-outlet></router-outlet>
+</main>
+
+<app-footer></app-footer>
+
+<!-- Footer -->
+<!-- <footer class="main-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <ul>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Official Store</a></li>
+          <li><a href="#">Company</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Get Help</h3>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Payment</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#" class="social-link">
+            <mat-icon>facebook</mat-icon>
+          </a>
+          <a href="#" class="social-link instagram">
+            <mat-icon>camera_alt</mat-icon>
+          </a>
+          <a href="#" class="social-link twitter">
+            <mat-icon>alternate_email</mat-icon>
+          </a>
+          <a href="#" class="social-link youtube">
+            <mat-icon>video_library</mat-icon>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-section brand-section">
+        <div class="footer-logo">
+          <span class="logo-text">MEJIWOO</span>
+          <span class="logo-subtitle">미지우</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Guide</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+</footer> -->

@@ -1,0 +1,65 @@
+// Badge component styles
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-xs $spacing-sm;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-bold;
+  text-transform: uppercase;
+  border-radius: $border-radius-sm;
+  line-height: 1;
+  
+  // Badge variants
+  &--primary {
+    background-color: $primary-black;
+    color: $primary-white;
+  }
+  
+  &--success {
+    background-color: $success-green;
+    color: $primary-white;
+  }
+  
+  &--warning {
+    background-color: $warning-orange;
+    color: $primary-white;
+  }
+  
+  &--danger {
+    background-color: $error-red;
+    color: $primary-white;
+  }
+  
+  &--sale {
+    background-color: $error-red;
+    color: $primary-white;
+  }
+  
+  &--new {
+    background-color: $success-green;
+    color: $primary-white;
+  }
+  
+  &--out-of-stock {
+    background-color: $gray-dark;
+    color: $primary-white;
+  }
+  
+  // Size variants
+  &--small {
+    padding: 2px $spacing-xs;
+    font-size: 10px;
+  }
+  
+  &--large {
+    padding: $spacing-sm $spacing-md;
+    font-size: $font-size-sm;
+  }
+  
+  // Pill shape
+  &--pill {
+    border-radius: $border-radius-xl;
+  }
+}

@@ -1,0 +1,45 @@
+// Grid layout system
+
+.product-grid {
+  display: grid;
+  gap: $spacing-md;
+  
+  // Mobile: 1 column
+  grid-template-columns: 1fr;
+  
+  // Tablet: 2 columns
+  @include respond-above($breakpoint-sm) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  // Desktop: 3 columns
+  @include respond-above($breakpoint-md) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  // Large Desktop: 4 columns (matching design)
+  @include respond-above($breakpoint-lg) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.catalog-layout {
+  display: grid;
+  gap: $spacing-xl;
+  
+  // Mobile: single column
+  grid-template-columns: 1fr;
+  
+  // Desktop: sidebar + content
+  @include respond-above($breakpoint-md) {
+    grid-template-columns: 280px 1fr;
+  }
+  
+  &__sidebar {
+    // Sidebar styles
+  }
+  
+  &__content {
+    // Content area styles
+  }
+}

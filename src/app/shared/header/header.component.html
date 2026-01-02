@@ -1,0 +1,74 @@
+<header class="main-header">
+  <div class="container">
+    <div class="header-content">
+
+      <!-- Logo -->
+      <div class="logo-box">
+        <a routerLink="/" class="logo-text">LOGO</a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav">
+        <ul class="nav-list">
+          <li><a href="/">Men</a></li>
+
+          <!-- <li class="has-dropdown">
+            <a href="#">Category <i class="fa-solid fa-angle-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">Kids</a></li>
+              <li><a href="#">Others</a></li>
+            </ul>
+          </li> -->
+
+          <li><a href="/women">Women </a></li>
+          <!-- <li class="nav-item">
+             <a routerLink="/women" routerLinkActive="active" class="nav-link">Women</a>
+          </li> -->
+          <li><a href="#">Kids</a></li>
+          <li><a href="#">Couple</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Side Actions -->
+      <div class="header-actions">
+        <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="#"><i class="fa-regular fa-user"></i></a>
+        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        <a href="#" class="offer-btn">Sign Up</a>
+        <button class="hamburger" (click)="toggleMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas" [class.active]="isMenuOpen">
+    <div class="offcanvas-header">
+      <span class="logo-text">LOGO</span>
+      <button class="close-btn" (click)="toggleMenu()">
+        <i class="fa-solid fa-times"></i>
+      </button>
+    </div>
+    <ul class="offcanvas-menu">
+      <li><a routerLink="/">Men</a></li>
+      <!-- <li>
+        <span class="submenu-toggle" (click)="toggleSubmenu('category')">
+          Category <i class="fa-solid fa-angle-down"></i>
+        </span>
+        <ul class="submenu" [class.open]="openSubmenu === 'category'">
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Kids</a></li>
+          <li><a href="#">Others</a></li>
+        </ul>
+      </li> -->
+      <li><a href="#">Women</a></li>
+      <li><a href="#">Kids</a></li>
+      <li><a href="#">Couple</a></li>
+    </ul>
+  </div>
+  <div class="offcanvas-overlay" [class.active]="isMenuOpen" (click)="toggleMenu()"></div>
+</header>

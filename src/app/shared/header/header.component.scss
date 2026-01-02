@@ -1,0 +1,242 @@
+.main-header {
+  background: #f9fbff;
+  padding: 18px 45px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  position: relative;
+  z-index: 1000;
+
+  .header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  .logo-box {
+    background: #ccff66;
+    padding: 10px 20px;
+    border-radius: 12px;
+
+    .logo-text {
+      font-size: 22px;
+      font-weight: 700;
+      color: #000;
+      text-decoration: none;
+    }
+  }
+
+  // Desktop Nav
+  .desktop-nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+
+    .nav-list {
+      display: flex;
+      gap: 45px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      li {
+        position: relative;
+
+        a {
+          text-decoration: none;
+          font-size: 15px;
+          font-weight: 500;
+          color: #333;
+          display: flex;
+          align-items: center;
+          gap: 4px;
+          padding: 5px 0;
+
+          &:hover {
+            color: #000;
+          }
+        }
+
+        // Dropdown
+        &.has-dropdown {
+          .dropdown-menu {
+            position: absolute;
+            top: 120%;
+            left: 0;
+            background: #fff;
+            list-style: none;
+            padding: 10px 0;
+            margin: 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            display: none;
+            min-width: 160px;
+
+            li {
+              a {
+                display: block;
+                padding: 8px 16px;
+                font-size: 14px;
+                color: #333;
+
+                &:hover {
+                  background: #f0f0f0;
+                }
+              }
+            }
+          }
+
+          &:hover .dropdown-menu {
+            display: block;
+          }
+        }
+      }
+    }
+  }
+
+  // Right side
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    a {
+      color: #000;
+      font-size: 16px;
+    }
+
+    .offer-btn {
+      background: #ccff66;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      color: #000;
+      text-decoration: none;
+      transition: 0.3s;
+
+      &:hover {
+        background: #b8ff4d;
+      }
+    }
+
+    .hamburger {
+      background: none;
+      border: none;
+      font-size: 22px;
+      cursor: pointer;
+      display: none;
+    }
+  }
+
+  // Offcanvas
+  .offcanvas {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 260px;
+    height: 100%;
+    background: #fff;
+    transition: left 0.3s ease;
+    padding: 20px;
+    z-index: 1200;
+    overflow-y: auto;
+
+    &.active {
+      left: 0;
+    }
+
+    .offcanvas-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+
+      .logo-text {
+        font-size: 20px;
+        font-weight: bold;
+      }
+
+      .close-btn {
+        background: none;
+        border: none;
+        font-size: 22px;
+        cursor: pointer;
+      }
+    }
+
+    .offcanvas-menu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin-bottom: 12px;
+
+        a, .submenu-toggle {
+          text-decoration: none;
+          color: #333;
+          font-size: 15px;
+          font-weight: 500;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          &:hover {
+            color: #000;
+          }
+        }
+
+        .submenu {
+          list-style: none;
+          margin: 8px 0 0 12px;
+          padding: 0;
+          display: none;
+
+          &.open {
+            display: block;
+          }
+
+          li {
+            margin: 6px 0;
+
+            a {
+              font-size: 14px;
+              color: #555;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .offcanvas-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1100;
+
+    &.active {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  // Responsive
+  @media (max-width: 992px) {
+    .desktop-nav {
+      display: none;
+    }
+    .offer-btn {
+      display: none;
+    }
+    .hamburger {
+      display: block !important;
+    }
+  }
+}

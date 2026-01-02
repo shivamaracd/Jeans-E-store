@@ -1,0 +1,110 @@
+// Typography styles
+body {
+  font-family: $font-family-primary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-base;
+  color: $primary-black;
+}
+
+// Headings
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-family-primary;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  margin-bottom: $spacing-md;
+  color: $primary-black;
+}
+
+h1 {
+  font-size: $font-size-xxxl;
+  
+  @include respond-below($breakpoint-sm) {
+    font-size: $font-size-xxl;
+  }
+}
+
+h2 {
+  font-size: $font-size-xxl;
+  
+  @include respond-below($breakpoint-sm) {
+    font-size: $font-size-xl;
+  }
+}
+
+h3 {
+  font-size: $font-size-xl;
+  
+  @include respond-below($breakpoint-sm) {
+    font-size: $font-size-lg;
+  }
+}
+
+h4 {
+  font-size: $font-size-lg;
+}
+
+h5 {
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+}
+
+h6 {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+// Paragraphs
+p {
+  margin-bottom: $spacing-md;
+  
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Links
+a {
+  color: $primary-black;
+  text-decoration: none;
+  transition: $transition-normal;
+  
+  &:hover {
+    color: $accent-blue;
+  }
+}
+
+// Text utilities
+.text-primary { color: $primary-black !important; }
+.text-secondary { color: $gray-dark !important; }
+.text-muted { color: $gray-medium !important; }
+.text-success { color: $success-green !important; }
+.text-warning { color: $warning-orange !important; }
+.text-danger { color: $error-red !important; }
+.text-white { color: $primary-white !important; }
+
+.text-xs { font-size: $font-size-xs !important; }
+.text-sm { font-size: $font-size-sm !important; }
+.text-base { font-size: $font-size-base !important; }
+.text-lg { font-size: $font-size-lg !important; }
+.text-xl { font-size: $font-size-xl !important; }
+.text-xxl { font-size: $font-size-xxl !important; }
+
+.font-light { font-weight: $font-weight-light !important; }
+.font-normal { font-weight: $font-weight-normal !important; }
+.font-medium { font-weight: $font-weight-medium !important; }
+.font-bold { font-weight: $font-weight-bold !important; }
+
+.text-left { text-align: left !important; }
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+
+.text-uppercase { text-transform: uppercase !important; }
+.text-lowercase { text-transform: lowercase !important; }
+.text-capitalize { text-transform: capitalize !important; }
+
+.text-truncate { @include truncate-text(1); }
+.text-truncate-2 { @include truncate-text(2); }
+.text-truncate-3 { @include truncate-text(3); }

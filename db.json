@@ -1,0 +1,327 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Beige Acid Wash Men's Oversized Tees",
+      "description": "Comfortable oversized tee with acid wash finish. Perfect for casual wear with a relaxed fit.",
+      "sku": "TSHIRT-001",
+      "price": 649,
+      "originalPrice": 999,
+      "costPrice": 300,
+      "category": "t-shirts",
+      "subcategory": "casual-tees",
+      "brand": "WinX",
+      "gender": "men",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://via.placeholder.com/400x400/f5f5f5/000000?text=T-Shirt",
+          "isPrimary": true,
+          "alt": "Beige oversized tee front view"
+        },
+        {
+          "id": 2,
+          "url": "https://via.placeholder.com/400x400/e0e0e0/000000?text=Back+View",
+          "isPrimary": false,
+          "alt": "Beige oversized tee back view"
+        },
+        {
+          "id": 3,
+          "url": "https://via.placeholder.com/400x400/e0e0e0/000000?text=Back+View",
+          "isPrimary": true,
+          "alt": "Beige oversized tee back view"
+        },
+        {
+          "id": 4,
+          "url": "https://via.placeholder.com/400x400/e0e0e0/000000?text=Back+View",
+          "isPrimary": false,
+          "alt": "Beige oversized tee back view"
+        },
+        {
+          "id": 5,
+          "url": "https://via.placeholder.com/400x400/e0e0e0/000000?text=Back+View",
+          "isPrimary": false,
+          "alt": "Beige oversized tee back view"
+        }
+      ],
+      "variants": [
+        {
+          "id": 1,
+          "size": "S",
+          "color": "beige",
+          "stock": 25,
+          "sku": "TSHIRT-001-S-BEIGE"
+        },
+        {
+          "id": 2,
+          "size": "M",
+          "color": "beige",
+          "stock": 30,
+          "sku": "TSHIRT-001-M-BEIGE"
+        },
+        {
+          "id": 3,
+          "size": "L",
+          "color": "beige",
+          "stock": 20,
+          "sku": "TSHIRT-001-L-BEIGE"
+        },
+        {
+          "id": 4,
+          "size": "XL",
+          "color": "beige",
+          "stock": 15,
+          "sku": "TSHIRT-001-XL-BEIGE"
+        }
+      ],
+      "specifications": {
+        "material": "100% Cotton",
+        "fit": "Oversized",
+        "care": "Machine wash cold",
+        "weight": "180gsm"
+      },
+      "seo": {
+        "metaTitle": "Beige Acid Wash Men's Oversized Tees - WinX",
+        "metaDescription": "Shop comfortable oversized tees with acid wash finish. Perfect casual wear for men.",
+        "keywords": ["tshirt", "men", "oversized", "casual", "beige", "acid wash"]
+      },
+      "status": "published",
+      "isFeatured": true,
+      "isNewArrival": false,
+      "isOnSale": true,
+      "rating": 4.5,
+      "reviewCount": 128,
+      "totalStock": 90,
+      "lowStockThreshold": 10,
+      "createdAt": "2025-09-20T10:00:00Z",
+      "updatedAt": "2025-09-25T15:30:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Black Diesel Men's Straight Jeans",
+      "description": "Classic straight-fit jeans in premium black denim. Comfortable and versatile for everyday wear.",
+      "sku": "JEANS-001",
+      "price": 1599,
+      "originalPrice": 2199,
+      "costPrice": 800,
+      "category": "jeans",
+      "subcategory": "straight-fit",
+      "brand": "Diesel",
+      "gender": "men",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://via.placeholder.com/400x400/333333/ffffff?text=Jeans",
+          "isPrimary": true,
+          "alt": "Black straight jeans front view"
+        }
+      ],
+      "variants": [
+        {
+          "id": 1,
+          "size": "30",
+          "color": "black",
+          "stock": 15,
+          "sku": "JEANS-001-30-BLACK"
+        },
+        {
+          "id": 2,
+          "size": "32",
+          "color": "black",
+          "stock": 20,
+          "sku": "JEANS-001-32-BLACK"
+        },
+        {
+          "id": 3,
+          "size": "34",
+          "color": "black",
+          "stock": 18,
+          "sku": "JEANS-001-34-BLACK"
+        }
+      ],
+      "specifications": {
+        "material": "98% Cotton, 2% Elastane",
+        "fit": "Straight",
+        "care": "Machine wash cold, tumble dry low"
+      },
+      "seo": {
+        "metaTitle": "Black Diesel Men's Straight Jeans - WinX",
+        "metaDescription": "Premium black straight-fit jeans for men. Comfortable and stylish.",
+        "keywords": ["jeans", "men", "straight", "black", "diesel", "denim"]
+      },
+      "status": "published",
+      "isFeatured": false,
+      "isNewArrival": true,
+      "isOnSale": true,
+      "rating": 4.2,
+      "reviewCount": 89,
+      "totalStock": 53,
+      "lowStockThreshold": 10,
+      "createdAt": "2025-09-22T14:00:00Z",
+      "updatedAt": "2025-09-25T12:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Black Men's Leather Jacket",
+      "description": "Premium leather jacket with modern styling. Perfect for casual and formal occasions.",
+      "sku": "JACKET-001",
+      "price": 1799,
+      "originalPrice": 2499,
+      "category": "jackets",
+      "subcategory": "leather",
+      "brand": "WinX",
+      "gender": "men",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://via.placeholder.com/400x400/1a1a1a/ffffff?text=Jacket",
+          "isPrimary": true,
+          "alt": "Black leather jacket front view"
+        }
+      ],
+      "variants": [
+        {
+          "id": 1,
+          "size": "M",
+          "color": "black",
+          "stock": 8,
+          "sku": "JACKET-001-M-BLACK"
+        },
+        {
+          "id": 2,
+          "size": "L",
+          "color": "black",
+          "stock": 12,
+          "sku": "JACKET-001-L-BLACK"
+        }
+      ],
+      "specifications": {
+        "material": "Genuine Leather",
+        "fit": "Regular",
+        "care": "Professional leather cleaning only"
+      },
+      "seo": {
+        "metaTitle": "Black Men's Leather Jacket - WinX",
+        "metaDescription": "Premium leather jacket for men. Modern styling for any occasion.",
+        "keywords": ["jacket", "leather", "men", "black", "premium"]
+      },
+      "status": "published",
+      "isFeatured": true,
+      "isNewArrival": false,
+      "isOnSale": true,
+      "rating": 4.8,
+      "reviewCount": 45,
+      "totalStock": 20,
+      "lowStockThreshold": 5,
+      "createdAt": "2025-09-18T09:00:00Z",
+      "updatedAt": "2025-09-25T10:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "T-Shirts",
+      "slug": "t-shirts",
+      "description": "Comfortable and stylish t-shirts for all occasions",
+      "image": "assets/images/categories/tshirts.jpg",
+      "parentId": null,
+      "isActive": true,
+      "sortOrder": 1,
+      "seo": {
+        "metaTitle": "Men's T-Shirts Collection - WinX",
+        "metaDescription": "Shop the latest t-shirts for men. Comfortable, stylish, and affordable."
+      }
+    },
+    {
+      "id": 2,
+      "name": "Jeans",
+      "slug": "jeans",
+      "description": "Premium quality jeans in various fits and styles",
+      "image": "assets/images/categories/jeans.jpg",
+      "parentId": null,
+      "isActive": true,
+      "sortOrder": 2,
+      "seo": {
+        "metaTitle": "Men's Jeans Collection - WinX",
+        "metaDescription": "Premium quality jeans for men. Various fits and styles available."
+      }
+    },
+    {
+      "id": 3,
+      "name": "Jackets",
+      "slug": "jackets",
+      "description": "Stylish jackets for all seasons",
+      "image": "assets/images/categories/jackets.jpg",
+      "parentId": null,
+      "isActive": true,
+      "sortOrder": 3,
+      "seo": {
+        "metaTitle": "Men's Jackets Collection - WinX",
+        "metaDescription": "Stylish jackets for men. Perfect for all seasons."
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "customer@example.com",
+      "firstName": "John",
+      "lastName": "Doe",
+      "role": "customer",
+      "isActive": true,
+      "phone": "+1234567890",
+      "addresses": [],
+      "preferences": {
+        "newsletter": true,
+        "smsNotifications": false,
+        "emailNotifications": true,
+        "language": "en",
+        "currency": "INR"
+      },
+      "createdAt": "2025-09-20T10:00:00Z",
+      "updatedAt": "2025-09-25T10:00:00Z"
+    }
+  ],
+  "cart": [],
+  "orders": [],
+  "banners": [
+    {
+      "id": 1,
+      "title": "Winter Sale 2025",
+      "subtitle": "Up to 50% off on winter collection",
+      "image": "assets/images/banners/winter-sale.jpg",
+      "link": "/products?sale=true",
+      "buttonText": "Shop Now",
+      "isActive": true,
+      "position": "homepage-hero",
+      "startDate": "2025-09-20",
+      "endDate": "2025-12-31"
+    },
+    {
+      "id": 2,
+      "title": "New Collection",
+      "subtitle": "Discover the latest trends",
+      "image": "assets/images/banners/new-collection.jpg",
+      "link": "/products?new=true",
+      "buttonText": "Explore",
+      "isActive": true,
+      "position": "homepage-secondary",
+      "startDate": "2025-09-01",
+      "endDate": "2025-12-31"
+    }
+  ],
+  "content": [
+    {
+      "id": 1,
+      "page": "homepage",
+      "section": "hero",
+      "content": {
+        "title": "HOODIE",
+        "subtitle": "THE BEST HOODIE FOR CHILL VIBES",
+        "buttonText": "SHOP NOW",
+        "backgroundImage": "assets/images/hero/hoodie-hero.jpg"
+      },
+      "isActive": true
+    }
+  ]
+}

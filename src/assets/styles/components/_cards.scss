@@ -1,0 +1,63 @@
+// Card component styles
+
+.card {
+  @include card;
+  
+  &__header {
+    padding: $spacing-md $spacing-md 0;
+    border-bottom: $border-width-thin solid $gray-light;
+  }
+  
+  &__body {
+    padding: $spacing-md;
+  }
+  
+  &__footer {
+    padding: 0 $spacing-md $spacing-md;
+    border-top: $border-width-thin solid $gray-light;
+  }
+  
+  &__title {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+    margin-bottom: $spacing-xs;
+  }
+  
+  &__subtitle {
+    color: $gray-dark;
+    font-size: $font-size-sm;
+    margin-bottom: $spacing-md;
+  }
+  
+  &__text {
+    margin-bottom: $spacing-md;
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  
+  // Card variants
+  &--hover {
+    @include hover-lift;
+  }
+  
+  &--clickable {
+    cursor: pointer;
+    transition: all $transition-normal;
+    
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: $shadow-medium;
+    }
+  }
+  
+  &--bordered {
+    border: $border-width-thin solid $border-color-light;
+    box-shadow: none;
+  }
+  
+  &--elevated {
+    box-shadow: $shadow-medium;
+  }
+}
